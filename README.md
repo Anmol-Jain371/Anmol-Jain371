@@ -1,123 +1,96 @@
+<!-- Profile layout: TAP and AdikeScan lead; GitHub-compatible HTML only. -->
 <div align="center">
-  <img src="assets/header_banner.png" width="100%" alt="Anmol Jain // AI & Full-Stack Systems" />
-  <br><br>
-  <img src="assets/intro.png" width="340" alt="I Got Nothing To Say" />
+  <img src="assets/profile_header.svg" width="100%" alt="Anmol Jain — AI / ML, full-stack development, and developer tools. Ideas into working systems." />
 </div>
 
-<br>
-
 <table>
   <tr>
-    <td valign="middle">
-      <h2>Hey, I'm Anmol Jain</h2>
-      <p><strong>AI / ML Engineer & Full-Stack Developer</strong></p>
-      <p>
-        Building computer vision perception systems, privacy-first developer tooling,
-        and scalable full-stack applications.
-      </p>
-      <p>
-        <a href="https://github.com/Anmol-Jain371?tab=repositories"><code>Repositories</code></a> &bull;
-        <a href="https://marketplace.visualstudio.com/items?itemName=AnmolJainp.personal-vault"><code>VS Code Extension</code></a> &bull;
-        <a href="mailto:anmoljain277353@gmail.com"><code>anmoljain277353@gmail.com</code></a>
-      </p>
+    <td valign="middle" width="74%">
+      <h2>Hey, I'm Anmol.</h2>
+      <p>I build computer vision applications, useful web and mobile products, and tools for developers.</p>
+      <p>Currently exploring <strong>applied ML</strong>, <strong>learning platforms</strong>, and <strong>privacy-aware tooling</strong>.</p>
+      <p><a href="mailto:anmoljain277353@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/Anmol-Jain371?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=AnmolJainp.personal-vault">VS Code extension</a></p>
     </td>
-    <td align="center" valign="middle" width="260">
-      <img src="koi/koi.gif" width="220" alt="Activity Koi" />
-      <br>
-      <sub><em>Live Activity Koi &bull; updated nightly via GitHub Actions</em></sub>
+    <td align="center" valign="middle" width="26%">
+      <img src="koi/koi.gif" width="170" alt="Activity koi generated from my GitHub contributions" />
+      <br /><sub>Activity koi · refreshed nightly</sub>
     </td>
   </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" height="4" />
+## Featured projects
 
-### Machine Learning & Computer Vision
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection">
-        <img src="assets/card_roadvision.png" width="100%" alt="RoadVision AI" />
-      </a>
-      <h3><a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection">RoadVision AI</a></h3>
-      <p><strong>Real-Time 3D Pothole Perception & Road Audit</strong></p>
-      <p>Computer vision system for municipal road surface inspection. Performs real-time spatial perception, depth estimation, and 3D damage classification.</p>
-      <p><code>Python</code> <code>PyTorch</code> <code>OpenCV</code> <code>Computer Vision</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/YLD">
-        <img src="assets/card_adikescan.png" width="100%" alt="AdikeScan" />
-      </a>
-      <h3><a href="https://github.com/Anmol-Jain371/YLD">AdikeScan</a></h3>
-      <p><strong>Arecanut Plant Disease AI Diagnosis</strong></p>
-      <p>Plant pathology diagnostic platform classifying 9 distinct Arecanut palm disease classes with Grad-CAM visual explainability overlays and quantitative damage scoring.</p>
-      <p><code>Python</code> <code>Deep Learning</code> <code>Grad-CAM</code> <code>Web</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Anmol-Jain371/recruit-genesis-ai">Recruit Genesis AI</a></h3>
-      <p><strong>Candidate Resume Ranking Engine</strong></p>
-      <p>Automated recruitment pipeline analyzing candidate resumes against job descriptions through structural competency parsing and relevance scoring.</p>
-      <p><code>TypeScript</code> <code>NLP</code> <code>Next.js</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/CipherVault">
-        <img src="assets/card_ciphervault.png" width="100%" alt="CipherVault" />
-      </a>
-      <h3><a href="https://github.com/Anmol-Jain371/CipherVault">CipherVault</a></h3>
-      <p><strong>Encrypted Developer Secret & Key Vault</strong></p>
-      <p>Published extension on the VS Code Marketplace (<code>personal-vault</code>). Provides local encrypted storage and instant access for API tokens and credentials inside the IDE.</p>
-      <p><code>TypeScript</code> <code>VS Code API</code> <code>Security</code></p>
-    </td>
-  </tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" height="4" />
-
-### Systems, Full-Stack & Tooling
+Seven projects across AI, full-stack, security, and mobile development. Start with **TAP** and **AdikeScan**.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/ServerPLUS">
-        <img src="assets/card_serverplus.png" width="100%" alt="ServerPlus" />
-      </a>
-      <h3><a href="https://github.com/Anmol-Jain371/ServerPLUS">ServerPlus</a></h3>
-      <p><strong>SRE Predictive Failure & Incident Console</strong></p>
-      <p>Predictive failure monitoring system using linear regression time-series forecasting for memory exhaustion, paired with Prometheus metrics and a React Native mobile console.</p>
-      <p><code>React Native</code> <code>Python</code> <code>Prometheus</code> <code>DevOps</code></p>
+      <a href="https://github.com/akashbha/TAP"><img src="assets/project_tap.svg" width="100%" alt="TAP — training analytics portal" /></a>
+      <p>Role-based learning workspaces with trainee analytics, assessments, AI study assistance, and live updates.</p>
+      <p><code>React · Node.js · SQLite · SSE</code></p>
+      <p><sub>Team project · Contributor</sub></p>
+      <p><a href="https://github.com/akashbha/TAP"><strong>Explore TAP ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension">SentinelX</a></h3>
-      <p><strong>Browser Data Loss Prevention (DLP) for AI</strong></p>
-      <p>Client-side privacy-preserving Chrome extension monitoring outbound web payloads to prevent unauthorized sensitive data exfiltration to AI services.</p>
-      <p><code>JavaScript</code> <code>Chrome API</code> <code>Security</code></p>
+      <a href="https://github.com/Anmol-Jain371/YLD"><img src="assets/project_adikescan.svg" width="100%" alt="AdikeScan — arecanut plant health" /></a>
+      <p>Arecanut disease classification across nine health classes, with Grad-CAM overlays and tissue severity scoring.</p>
+      <p><code>PyTorch · FastAPI · React · Grad-CAM</code></p>
+      <p><sub>Repository: YLD</sub></p>
+      <p><a href="https://github.com/Anmol-Jain371/YLD"><strong>Explore AdikeScan ↗</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Anmol-Jain371/Rent_analyser_for_mom">Rent & Utility Manager</a></h3>
-      <p><strong>Rental Property & Expense Analytics</strong></p>
-      <p>Cross-platform mobile application handling tenant records, dynamic utility split calculations, financial analytics charts, and automated PDF invoice generation.</p>
-      <p><code>Dart</code> <code>Flutter</code> <code>Mobile</code></p>
+      <a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection"><img src="assets/project_roadvision.svg" width="100%" alt="RoadVision AI — road defect perception" /></a>
+      <p>Detects and tracks potholes in video, estimates relative depth, and exports road audit records. Physical depth validation is ongoing.</p>
+      <p><code>Python · YOLOv8 · MiDaS · OpenCV</code></p>
+      <p><sub>Detection · Tracking · Road audits</sub></p>
+      <p><a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection"><strong>Explore RoadVision AI ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Anmol-Jain371/Campus_colab_hub">Campus Collaboration Hub</a></h3>
-      <p><strong>Student Cross-Disciplinary Project Platform</strong></p>
-      <p>Matchmaking and project coordination workspace enabling university students across departments to build teams, track milestones, and share assets.</p>
-      <p><code>JavaScript</code> <code>React</code> <code>Node.js</code></p>
+      <a href="https://github.com/Anmol-Jain371/Wrongway-project"><img src="assets/project_wrongway.svg" width="100%" alt="WRONGWAY — speak. review. report." /></a>
+      <p>Voice-first road incident reporting for Indian roads, with editable transcripts, map-based reports, and recurring-location insights.</p>
+      <p><code>FastAPI · JavaScript · Leaflet · SQL</code></p>
+      <p><sub>Citizen reports · Review before submission</sub></p>
+      <p><a href="https://github.com/Anmol-Jain371/Wrongway-project"><strong>Explore WRONGWAY ↗</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anmol-Jain371/CipherVault"><img src="assets/project_ciphervault.svg" width="100%" alt="CipherVault — your files. within reach." /></a>
+      <p>Access an encrypted home file vault from VS Code on a lab computer, with read-only remote browsing and workspace export.</p>
+      <p><code>TypeScript · VS Code API · Node.js</code></p>
+      <p><sub>VS Code extension · Remote file access</sub></p>
+      <p><a href="https://github.com/Anmol-Jain371/CipherVault"><strong>Explore CipherVault ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension"><img src="assets/project_sentinelx.svg" width="100%" alt="SentinelX — a check before you share" /></a>
+      <p>Browser extension that detects sensitive text locally and applies warning or redaction policies before sharing with AI services.</p>
+      <p><code>JavaScript · Chrome MV3 · FastAPI</code></p>
+      <p><sub>Local detection · Policy-based checks</sub></p>
+      <p><a href="https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension"><strong>Explore SentinelX ↗</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/Anmol-Jain371/Rent_analyser_for_mom"><img src="assets/project_rent.svg" width="520" alt="Rent &amp; Utility Manager — built for my mom" /></a>
+      <p>A Flutter app built to help my mom manage tenants, monthly rent, utility splits, payment records, and PDF invoices.</p>
+      <p><code>Flutter · Dart · SQLite · PDF</code></p>
+      <p><sub>Offline storage · A family use case</sub></p>
+      <p><a href="https://github.com/Anmol-Jain371/Rent_analyser_for_mom"><strong>Explore Rent &amp; Utility Manager ↗</strong></a></p>
     </td>
   </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" height="4" />
+## Tools I work with
 
-### Technical Arsenal
-
-| Domain | Technologies & Tooling |
+| Area | Technologies |
 | :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, Dart, Java, SQL, Rust |
-| **AI / Machine Learning** | PyTorch, TensorFlow, OpenCV, Grad-CAM, Scikit-learn, Pandas, NumPy |
-| **Full-Stack & Mobile** | React, Next.js, React Native, Flutter, Node.js, Express, Vite, REST APIs |
-| **DevOps & Infrastructure** | Docker, GitHub Actions, Prometheus, Linux, Git |
+| **Languages** | Python · TypeScript · JavaScript · Dart · SQL |
+| **AI & computer vision** | PyTorch · OpenCV · YOLO · Grad-CAM · NumPy · Pandas |
+| **Web & mobile** | React · Node.js · FastAPI · Flask · Flutter |
+| **Data & delivery** | SQLite · PostgreSQL · Docker · GitHub Actions · Git |
+
+<div align="center">
+  <sub>Curious about how a project works? Open the repository for its setup, architecture, and current limitations.</sub>
+</div>
