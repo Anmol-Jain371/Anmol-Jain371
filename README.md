@@ -27,19 +27,21 @@
 
 ## Featured projects
 
-Seven projects across AI, full-stack development, security, and cloud infrastructure. Start with **TAP** and **AdikeScan**.
+Seven builds. Seven moving stories. Start with **TAP** and **AdikeScan**.
+
+<sub>Illustrated motion previews, not recordings of the apps. Prefer less movement? <a href="assets/project-gallery-still.png">Open the still gallery</a>.</sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/akashbha/TAP"><img src="assets/project_tap.svg" width="100%" alt="TAP — training analytics portal" /></a>
+      <a href="https://github.com/akashbha/TAP"><img src="assets/motion_tap.gif" width="100%" alt="TAP — training analytics portal" /></a>
       <p>Role-based learning workspaces with trainee analytics, assessments, AI study assistance, and live updates.</p>
       <p><code>React · Node.js · SQLite · SSE</code></p>
       <p><sub>Team project · Contributor</sub></p>
       <p><a href="https://github.com/akashbha/TAP"><strong>Explore TAP ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/YLD"><img src="assets/project_adikescan.svg" width="100%" alt="AdikeScan — arecanut plant health" /></a>
+      <a href="https://github.com/Anmol-Jain371/YLD"><img src="assets/motion_adikescan.gif" width="100%" alt="AdikeScan — arecanut plant health" /></a>
       <p>Arecanut disease classification across nine health classes, with Grad-CAM overlays and tissue severity scoring.</p>
       <p><code>PyTorch · FastAPI · React · Grad-CAM</code></p>
       <p><sub>Repository: YLD</sub></p>
@@ -48,14 +50,14 @@ Seven projects across AI, full-stack development, security, and cloud infrastruc
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection"><img src="assets/project_roadvision.svg" width="100%" alt="RoadVision AI — road defect perception" /></a>
+      <a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection"><img src="assets/motion_roadvision.gif" width="100%" alt="RoadVision AI — road defect perception" /></a>
       <p>Detects and tracks potholes in video, estimates relative depth, and exports road audit records. Physical depth validation is ongoing.</p>
       <p><code>Python · YOLOv8 · MiDaS · OpenCV</code></p>
       <p><sub>Detection · Tracking · Road audits</sub></p>
       <p><a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection"><strong>Explore RoadVision AI ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/Wrongway-project"><img src="assets/project_wrongway.svg" width="100%" alt="WRONGWAY — speak. review. report." /></a>
+      <a href="https://github.com/Anmol-Jain371/Wrongway-project"><img src="assets/motion_wrongway.gif" width="100%" alt="WRONGWAY — speak. review. report." /></a>
       <p>Voice-first road incident reporting for Indian roads, with editable transcripts, map-based reports, and recurring-location insights.</p>
       <p><code>FastAPI · JavaScript · Leaflet · SQL</code></p>
       <p><sub>Citizen reports · Review before submission</sub></p>
@@ -64,14 +66,14 @@ Seven projects across AI, full-stack development, security, and cloud infrastruc
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/CipherVault"><img src="assets/project_ciphervault.svg" width="100%" alt="CipherVault — your files. within reach." /></a>
+      <a href="https://github.com/Anmol-Jain371/CipherVault"><img src="assets/motion_ciphervault.gif" width="100%" alt="CipherVault — your files. within reach." /></a>
       <p>Access an encrypted home file vault from VS Code on a lab computer, with read-only remote browsing and workspace export.</p>
       <p><code>TypeScript · VS Code API · Node.js</code></p>
       <p><sub>VS Code extension · Remote file access</sub></p>
       <p><a href="https://github.com/Anmol-Jain371/CipherVault"><strong>Explore CipherVault ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension"><img src="assets/project_sentinelx.svg" width="100%" alt="SentinelX — a check before you share" /></a>
+      <a href="https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension"><img src="assets/motion_sentinelx.gif" width="100%" alt="SentinelX — a check before you share" /></a>
       <p>Browser extension that detects sensitive text locally and applies warning or redaction policies before sharing with AI services.</p>
       <p><code>JavaScript · Chrome MV3 · FastAPI</code></p>
       <p><sub>Local detection · Policy-based checks</sub></p>
@@ -80,7 +82,7 @@ Seven projects across AI, full-stack development, security, and cloud infrastruc
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><img src="assets/project_cloud.svg" width="100%" alt="Cloud Skill Lab — candidate analysis and cloud workflows" /></a>
+      <a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><img src="assets/motion_cloud.gif" width="100%" alt="Cloud Skill Lab — candidate analysis and cloud workflows" /></a>
       <p>A candidate analysis application combining resume processing and GitHub profile scoring with AWS integration and infrastructure as code.</p>
       <p><code>React · Python · AWS · Terraform · Docker</code></p>
       <p><sub>Weighted scoring · Cloud integrations · Deployment tooling</sub></p>
