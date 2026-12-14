@@ -1,105 +1,131 @@
-<!-- Profile layout: TAP and AdikeScan lead; GitHub-compatible HTML only. -->
 <div align="center">
-  <img src="assets/profile_header.svg" width="100%" alt="Anmol Jain — AI / ML, full-stack development, and developer tools. Ideas into working systems." />
+  <img src="assets/profile_header.svg" width="100%" alt="Anmol Jain — applied AI, full-stack products, and developer tools" />
 </div>
 
-<div align="center">
-  <a href="https://github.com/Anmol-Jain371/Anmol-Jain371/blob/main/assets/you-got-me.mp4">
-    <img src="assets/profile_signal_v2.gif" width="100%" alt="A brief glitch-style signal reveal followed by the You got me clip from Breaking Bad. Click to open the original video." />
-  </a>
-  <br /><sub><a href="assets/you-got-me.mp4">Original clip</a> · <a href="assets/profile_signal_still_v2.png">Still image</a></sub>
-</div>
+## Hey, I'm Anmol.
 
-<table>
-  <tr>
-    <td valign="middle" width="74%">
-      <h2>Hey, I'm Anmol.</h2>
-      <p>I build computer vision applications, useful web and mobile products, and tools for developers.</p>
-      <p>Currently exploring <strong>applied ML</strong>, <strong>learning platforms</strong>, and <strong>privacy-aware tooling</strong>.</p>
-      <p><a href="mailto:anmoljain277353@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/Anmol-Jain371?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=AnmolJainp.personal-vault">VS Code extension</a></p>
-    </td>
-    <td align="center" valign="middle" width="26%">
-      <img src="koi/koi.gif" width="170" alt="Activity koi generated from my GitHub contributions" />
-      <br /><sub>Activity koi · refreshed nightly</sub>
-    </td>
-  </tr>
-</table>
+I build **computer vision applications**, **full-stack products**, and **privacy-aware developer tools**. I like projects with a clear purpose, from training platforms to safer roads.
+
+[Email](mailto:anmoljain277353@gmail.com) · [All repositories](https://github.com/Anmol-Jain371?tab=repositories) · [VS Code extension](https://marketplace.visualstudio.com/items?itemName=AnmolJainp.personal-vault)
 
 ## Featured projects
 
-Seven builds. Seven moving stories. Start with **TAP** and **AdikeScan**.
+**Start with TAP and AdikeScan.** Each project includes its repository and a short explanation of what it does.
 
-<sub>Illustrated motion previews, not recordings of the apps. Prefer less movement? <a href="assets/project-gallery-still.png">Open the still gallery</a>.</sub>
+<sub>The animations illustrate each project. <a href="assets/project-gallery-still.png">View the still gallery</a> for a quieter version.</sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/akashbha/TAP"><img src="assets/motion_tap.gif" width="100%" alt="TAP — training analytics portal" /></a>
-      <p>Role-based learning workspaces with trainee analytics, assessments, AI study assistance, and live updates.</p>
-      <p><code>React · Node.js · SQLite · SSE</code></p>
-      <p><sub>Team project · Contributor</sub></p>
-      <p><a href="https://github.com/akashbha/TAP"><strong>Explore TAP ↗</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/YLD"><img src="assets/motion_adikescan.gif" width="100%" alt="AdikeScan — arecanut plant health" /></a>
-      <p>Arecanut disease classification across nine health classes, with Grad-CAM overlays and tissue severity scoring.</p>
-      <p><code>PyTorch · FastAPI · React · Grad-CAM</code></p>
-      <p><sub>Repository: YLD</sub></p>
-      <p><a href="https://github.com/Anmol-Jain371/YLD"><strong>Explore AdikeScan ↗</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection"><img src="assets/motion_roadvision.gif" width="100%" alt="RoadVision AI — road defect perception" /></a>
-      <p>Detects and tracks potholes in video, estimates relative depth, and exports road audit records. Physical depth validation is ongoing.</p>
-      <p><code>Python · YOLOv8 · MiDaS · OpenCV</code></p>
-      <p><sub>Detection · Tracking · Road audits</sub></p>
-      <p><a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection"><strong>Explore RoadVision AI ↗</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/Wrongway-project"><img src="assets/motion_wrongway.gif" width="100%" alt="WRONGWAY — speak. review. report." /></a>
-      <p>Voice-first road incident reporting for Indian roads, with editable transcripts, map-based reports, and recurring-location insights.</p>
-      <p><code>FastAPI · JavaScript · Leaflet · SQL</code></p>
-      <p><sub>Citizen reports · Review before submission</sub></p>
-      <p><a href="https://github.com/Anmol-Jain371/Wrongway-project"><strong>Explore WRONGWAY ↗</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/CipherVault"><img src="assets/motion_ciphervault.gif" width="100%" alt="CipherVault — your files. within reach." /></a>
-      <p>Access an encrypted home file vault from VS Code on a lab computer, with read-only remote browsing and workspace export.</p>
-      <p><code>TypeScript · VS Code API · Node.js</code></p>
-      <p><sub>VS Code extension · Remote file access</sub></p>
-      <p><a href="https://github.com/Anmol-Jain371/CipherVault"><strong>Explore CipherVault ↗</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension"><img src="assets/motion_sentinelx.gif" width="100%" alt="SentinelX — a check before you share" /></a>
-      <p>Browser extension that detects sensitive text locally and applies warning or redaction policies before sharing with AI services.</p>
-      <p><code>JavaScript · Chrome MV3 · FastAPI</code></p>
-      <p><sub>Local detection · Policy-based checks</sub></p>
-      <p><a href="https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension"><strong>Explore SentinelX ↗</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><img src="assets/motion_cloud.gif" width="100%" alt="Cloud Skill Lab — candidate analysis and cloud workflows" /></a>
-      <p>A candidate analysis application combining resume processing and GitHub profile scoring with AWS integration and infrastructure as code.</p>
-      <p><code>React · Python · AWS · Terraform · Docker</code></p>
-      <p><sub>Weighted scoring · Cloud integrations · Deployment tooling</sub></p>
-      <p><a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><strong>Explore Cloud Skill Lab ↗</strong></a></p>
-    </td>
-  </tr>
-</table>
+### 01 · TAP — Training Analytics Portal
+
+<a href="https://github.com/akashbha/TAP"><img src="assets/motion_tap_readable.gif" width="620" alt="Animated illustration of TAP — Training Analytics Portal" /></a>
+
+A shared training platform for admins, trainers, and trainees, with assessments, cohort analytics, AI study assistance, and real-time updates.
+
+`React` `Node.js` `SQLite` `SSE`
+
+**My contributions:** Ask TAP AI backend, direct-message scoping, interactive profiles, and CI / browser-test fixes. [See my commits](https://github.com/akashbha/TAP/commits?author=Anmol-Jain371).
+
+[**Repository ↗**](https://github.com/akashbha/TAP) · [Live demo](https://tap-training-portal.onrender.com/) · [Architecture & API](https://github.com/akashbha/TAP/blob/main/docs/API.md)
+
+---
+
+### 02 · AdikeScan — YLD
+
+<a href="https://github.com/Anmol-Jain371/YLD"><img src="assets/motion_adikescan_readable.gif" width="620" alt="Animated illustration of AdikeScan — YLD" /></a>
+
+Classifies nine arecanut health classes and presents Grad-CAM overlays and tissue severity estimates to help explain predictions.
+
+`PyTorch` `FastAPI` `React` `Grad-CAM`
+
+**My contributions:** Botanical frontend redesign, diagnostics interface, and backend path/configuration work. [See my commits](https://github.com/Anmol-Jain371/YLD/commits?author=Anmol-Jain371).
+
+[**Repository ↗**](https://github.com/Anmol-Jain371/YLD) · [Setup & model details](https://github.com/Anmol-Jain371/YLD#readme) · [Example Grad-CAM output](https://github.com/Anmol-Jain371/YLD/blob/main/YLD/backend/gradcam_outputs/sample2_stem_cracking_overlay.png)
+
+<details>
+<summary>See the actual AdikeScan interface</summary>
+<br />
+<img src="assets/adikescan-app.png" width="620" alt="AdikeScan application screenshot showing the plant image upload interface" />
+<p>Screenshot from the project repository. <a href="https://github.com/Anmol-Jain371/YLD/blob/main/YLD/frontend/screenshot.png">View the original</a>.</p>
+</details>
+
+---
+
+### 03 · RoadVision AI
+
+<a href="https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection"><img src="assets/motion_roadvision_readable.gif" width="620" alt="Animated illustration of RoadVision AI" /></a>
+
+Detects and tracks potholes in video, estimates relative depth, and exports road audit records. Physical depth validation is ongoing.
+
+`Python` `YOLOv8` `MiDaS` `OpenCV`
+
+[**Repository ↗**](https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection) · [Training & evaluation](https://github.com/Anmol-Jain371/Deep_Learning_project---POTHOLEdetection#readme)
+
+---
+
+### 04 · WRONGWAY
+
+<a href="https://github.com/Anmol-Jain371/Wrongway-project"><img src="assets/motion_wrongway_readable.gif" width="620" alt="Animated illustration of WRONGWAY" /></a>
+
+Voice-first road incident reporting for Indian roads. Review the transcript and location before submitting, then explore recurring locations on a map.
+
+`FastAPI` `JavaScript` `Leaflet` `SQL`
+
+[**Repository ↗**](https://github.com/Anmol-Jain371/Wrongway-project) · [Live demo](https://wrongway-project.vercel.app/) · [App screenshots](https://github.com/Anmol-Jain371/Wrongway-project#see-it-in-action)
+
+---
+
+### 05 · CipherVault
+
+<a href="https://github.com/Anmol-Jain371/CipherVault"><img src="assets/motion_ciphervault_readable.gif" width="620" alt="Animated illustration of CipherVault" /></a>
+
+Browse an encrypted home file vault from VS Code on a lab computer, with read-only remote access and workspace export.
+
+`TypeScript` `VS Code API` `Node.js`
+
+[**Repository ↗**](https://github.com/Anmol-Jain371/CipherVault) · [Install extension](https://marketplace.visualstudio.com/items?itemName=AnmolJainp.personal-vault) · [Setup guide](https://github.com/Anmol-Jain371/CipherVault#readme)
+
+---
+
+### 06 · SentinelX
+
+<a href="https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension"><img src="assets/motion_sentinelx_readable.gif" width="620" alt="Animated illustration of SentinelX" /></a>
+
+Detects sensitive text locally in the browser and applies warning or redaction policies before sharing with AI services.
+
+`JavaScript` `Chrome MV3` `FastAPI`
+
+[**Repository ↗**](https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension) · [Threat model](https://github.com/Anmol-Jain371/Sentinal-The-Ai-filter-extension/blob/main/docs/THREAT_MODEL.md)
+
+---
+
+### 07 · Cloud Skill Lab
+
+<a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><img src="assets/motion_cloud_readable.gif" width="620" alt="Animated illustration of Cloud Skill Lab" /></a>
+
+Combines resume processing and weighted GitHub profile scoring with AWS integration and infrastructure as code.
+
+`React` `Python` `AWS` `Terraform` `Docker`
+
+[**Repository ↗**](https://github.com/Anmol-Jain371/cloud-skill-lab) · [Deployment notes](https://github.com/Anmol-Jain371/cloud-skill-lab/blob/main/aws_deployment_and_testing_notes.md)
+
+---
 
 ## Tools I work with
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python · TypeScript · JavaScript · Dart · SQL |
-| **AI & computer vision** | PyTorch · OpenCV · YOLO · Grad-CAM · NumPy · Pandas |
-| **Web & mobile** | React · Node.js · FastAPI · Flask · Flutter |
-| **Data & delivery** | SQLite · PostgreSQL · Docker · GitHub Actions · Git |
+**Languages:** Python · TypeScript · JavaScript · Dart · SQL
+
+**AI & vision:** PyTorch · OpenCV · YOLO · Grad-CAM · NumPy · Pandas
+
+**Web & mobile:** React · Node.js · FastAPI · Flask · Flutter
+
+**Data & delivery:** SQLite · PostgreSQL · Docker · GitHub Actions · Git
+
+## A little personality
 
 <div align="center">
-  <sub>Curious about how a project works? Open the repository for its setup, architecture, and current limitations.</sub>
+  <a href="https://github.com/Anmol-Jain371/Anmol-Jain371/blob/main/assets/you-got-me.mp4">
+    <img src="assets/profile_signal_v2.gif" width="520" alt="You got me — Breaking Bad clip with a brief glitch-style intro" />
+  </a>
+  <p><a href="assets/you-got-me.mp4">Original clip</a> · <a href="assets/profile_signal_still_v2.png">Still image</a></p>
+  <img src="koi/koi.gif" width="120" alt="Activity koi generated from my GitHub contributions" />
+  <p><sub>Activity koi · refreshed nightly</sub></p>
 </div>
