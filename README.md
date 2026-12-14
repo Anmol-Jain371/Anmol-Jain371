@@ -3,6 +3,13 @@
   <img src="assets/profile_header.svg" width="100%" alt="Anmol Jain — AI / ML, full-stack development, and developer tools. Ideas into working systems." />
 </div>
 
+<div align="center">
+  <a href="https://github.com/Anmol-Jain371/Anmol-Jain371/blob/main/assets/you-got-me.mp4">
+    <img src="assets/profile_signal.gif" width="520" alt="A brief glitch-style signal reveal followed by the You got me clip from Breaking Bad. Click to open the original video." />
+  </a>
+  <br /><sub>A little personality before the projects. <a href="assets/you-got-me.mp4">Original clip</a> · <a href="assets/profile_signal_still.png">Still image</a></sub>
+</div>
+
 <table>
   <tr>
     <td valign="middle" width="74%">
