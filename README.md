@@ -65,8 +65,20 @@ I build computer vision apps, web products, and developer tools. Here are a few 
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><img src="assets/plate_cloud.gif" width="100%" alt="Cloud Skill Lab — illustrated job pipeline" /></a></td>
-    <td width="50%" valign="middle"><h3><a href="https://github.com/Anmol-Jain371/cloud-skill-lab">Cloud Skill Lab</a></h3><p>Resume processing and weighted GitHub profile scoring with AWS integration and infrastructure as code.</p><p><code>React · Python · AWS · Terraform</code></p><p><a href="https://github.com/Anmol-Jain371/cloud-skill-lab">Code ↗</a> · <a href="https://github.com/Anmol-Jain371/cloud-skill-lab/blob/main/aws_deployment_and_testing_notes.md">Deployment notes</a></p></td>
+    <td width="50%" valign="top">
+<a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><img src="assets/plate_cloud.gif" width="100%" alt="Cloud Skill Lab — animated project illustration" /></a>
+<h3><a href="https://github.com/Anmol-Jain371/cloud-skill-lab">Cloud Skill Lab</a></h3>
+<p>Resume processing and weighted GitHub profile scoring with AWS integration and infrastructure as code.</p>
+<p><code>React · Python · AWS · Terraform</code></p>
+<p><a href="https://github.com/Anmol-Jain371/cloud-skill-lab">Code ↗</a> · <a href="https://github.com/Anmol-Jain371/cloud-skill-lab/blob/main/aws_deployment_and_testing_notes.md">Deployment notes</a></p>
+    </td>
+    <td width="50%" valign="top">
+<a href="https://github.com/Anmol-Jain371/ServerPLUS"><img src="assets/plate_serverplus.gif" width="100%" alt="ServerPlus — animated telemetry and memory trend illustration" /></a>
+<h3><a href="https://github.com/Anmol-Jain371/ServerPLUS">ServerPlus</a></h3>
+<p>An SRE monitoring prototype with memory trend forecasting, Prometheus metrics, and a mobile incident console.</p>
+<p><code>React Native · Python · FastAPI · Prometheus</code></p>
+<p><a href="https://github.com/Anmol-Jain371/ServerPLUS">Code ↗</a> · <a href="https://github.com/Anmol-Jain371/ServerPLUS#readme">Architecture & setup</a></p>
+    </td>
   </tr>
 </table>
 
