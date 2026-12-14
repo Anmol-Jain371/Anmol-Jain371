@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img">
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect x="1" y="1" width="998" height="278" rx="16" fill="#0d1117" stroke="#263342"/>
+<rect x="1" y="1" width="998" height="278" rx="16" fill="url(#g)"/>
+<path d="M32 40h38" stroke="#e4cc7e" stroke-width="4"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#edf3f8">
+<text x="82" y="46" font-size="16" fill="#e4cc7e" font-family="Consolas,monospace">07 / CLOUD INFRASTRUCTURE</text>
+<text x="32" y="120" font-size="44" font-weight="700">Cloud Skill Lab</text>
+<text x="34" y="160" font-size="20" fill="#aab9c8">CANDIDATE ANALYSIS / CLOUD WORKFLOWS</text>
+<text x="34" y="230" font-size="17" fill="#e4cc7e" font-family="Consolas,monospace">FULL-STACK + INFRASTRUCTURE AS CODE</text></g>
+<g fill="none" stroke="#e4cc7e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M746 127c-30 0-36-43-8-53 1-45 64-53 81-15 35-18 66 6 61 34 40-3 44 55 6 55H750"/>
+<path d="M812 148v33m-52 0h105m-105 0v20m105-20v20"/>
+<rect x="739" y="202" width="43" height="30" rx="5"/><rect x="843" y="202" width="43" height="30" rx="5"/>
+</g></svg>

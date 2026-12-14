@@ -5,9 +5,9 @@
 
 <div align="center">
   <a href="https://github.com/Anmol-Jain371/Anmol-Jain371/blob/main/assets/you-got-me.mp4">
-    <img src="assets/profile_signal.gif" width="520" alt="A brief glitch-style signal reveal followed by the You got me clip from Breaking Bad. Click to open the original video." />
+    <img src="assets/profile_signal_v2.gif" width="100%" alt="A brief glitch-style signal reveal followed by the You got me clip from Breaking Bad. Click to open the original video." />
   </a>
-  <br /><sub>A little personality before the projects. <a href="assets/you-got-me.mp4">Original clip</a> · <a href="assets/profile_signal_still.png">Still image</a></sub>
+  <br /><sub><a href="assets/you-got-me.mp4">Original clip</a> · <a href="assets/profile_signal_still_v2.png">Still image</a></sub>
 </div>
 
 <table>
@@ -27,7 +27,7 @@
 
 ## Featured projects
 
-Seven projects across AI, full-stack, security, and mobile development. Start with **TAP** and **AdikeScan**.
+Seven projects across AI, full-stack development, security, and cloud infrastructure. Start with **TAP** and **AdikeScan**.
 
 <table>
   <tr>
@@ -80,11 +80,11 @@ Seven projects across AI, full-stack, security, and mobile development. Start wi
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://github.com/Anmol-Jain371/Rent_analyser_for_mom"><img src="assets/project_rent.svg" width="520" alt="Rent &amp; Utility Manager — built for my mom" /></a>
-      <p>A Flutter app built to help my mom manage tenants, monthly rent, utility splits, payment records, and PDF invoices.</p>
-      <p><code>Flutter · Dart · SQLite · PDF</code></p>
-      <p><sub>Offline storage · A family use case</sub></p>
-      <p><a href="https://github.com/Anmol-Jain371/Rent_analyser_for_mom"><strong>Explore Rent &amp; Utility Manager ↗</strong></a></p>
+      <a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><img src="assets/project_cloud.svg" width="100%" alt="Cloud Skill Lab — candidate analysis and cloud workflows" /></a>
+      <p>A candidate analysis application combining resume processing and GitHub profile scoring with AWS integration and infrastructure as code.</p>
+      <p><code>React · Python · AWS · Terraform · Docker</code></p>
+      <p><sub>Weighted scoring · Cloud integrations · Deployment tooling</sub></p>
+      <p><a href="https://github.com/Anmol-Jain371/cloud-skill-lab"><strong>Explore Cloud Skill Lab ↗</strong></a></p>
     </td>
   </tr>
 </table>
