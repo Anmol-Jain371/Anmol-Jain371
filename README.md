@@ -8,6 +8,13 @@ I build **computer vision applications**, **full-stack products**, and **privacy
 
 [Email](mailto:anmoljain277353@gmail.com) · [All repositories](https://github.com/Anmol-Jain371?tab=repositories) · [VS Code extension](https://marketplace.visualstudio.com/items?itemName=AnmolJainp.personal-vault)
 
+<div align="center">
+  <a href="https://github.com/Anmol-Jain371/Anmol-Jain371/blob/main/assets/you-got-me.mp4">
+    <img src="assets/profile_signal_v2.gif" width="520" alt="You got me — Breaking Bad clip with a brief glitch-style intro" />
+  </a>
+  <p><a href="assets/you-got-me.mp4">Original clip</a> · <a href="assets/profile_signal_still_v2.png">Still image</a></p>
+</div>
+
 ## Featured projects
 
 **Start with TAP and AdikeScan.** Each project includes its repository and a short explanation of what it does.
@@ -119,13 +126,9 @@ Combines resume processing and weighted GitHub profile scoring with AWS integrat
 
 **Data & delivery:** SQLite · PostgreSQL · Docker · GitHub Actions · Git
 
-## A little personality
+## Activity koi
 
 <div align="center">
-  <a href="https://github.com/Anmol-Jain371/Anmol-Jain371/blob/main/assets/you-got-me.mp4">
-    <img src="assets/profile_signal_v2.gif" width="520" alt="You got me — Breaking Bad clip with a brief glitch-style intro" />
-  </a>
-  <p><a href="assets/you-got-me.mp4">Original clip</a> · <a href="assets/profile_signal_still_v2.png">Still image</a></p>
   <img src="koi/koi.gif" width="120" alt="Activity koi generated from my GitHub contributions" />
   <p><sub>Activity koi · refreshed nightly</sub></p>
 </div>
