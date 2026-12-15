@@ -1,12 +1,16 @@
 <img src="assets/notebook-header.png" width="100%" alt="Anmol Jain — computer vision, full-stack development, and developer tools" />
 
-I build computer vision apps, web products, and developer tools. Here are a few of the things I've been working on.
+I'm into AI / ML and full-stack development. Here are a few of the things I've been working on.
 
 [Email](mailto:anmoljain277353@gmail.com) · [Repositories](https://github.com/Anmol-Jain371?tab=repositories) · [VS Code extension](https://marketplace.visualstudio.com/items?itemName=AnmolJainp.personal-vault)
 
 <div align="center">
   <a href="https://github.com/Anmol-Jain371/Anmol-Jain371/blob/main/assets/you-got-me.mp4"><img src="assets/profile_signal_v2.gif" width="680" alt="You got me — Breaking Bad clip with a glitch intro" /></a>
   <p><sub><a href="assets/you-got-me.mp4">Original clip</a> · <a href="assets/profile_signal_still_v2.png">Still</a></sub></p>
+</div>
+
+<div align="center">
+  <a href="https://project-lc0c9.vercel.app/"><strong>↗ ENTER MY PORTFOLIO — AI / ML &amp; FULLSTACK</strong></a>
 </div>
 
 ## Featured projects
